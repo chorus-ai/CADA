@@ -1,3 +1,3 @@
 # Table of contents
 
-* [CADA](README.md)
+* [Developer Platform](README.md)
