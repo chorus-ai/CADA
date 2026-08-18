@@ -1,7 +1,6 @@
 ---
 description: Cohort Anjudication & Data Annotation (CADA)
 ---
-## CADA
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](https://opensource.org/licenses/MIT)
 
 CADA is the annotation and adjudication workspace inside the **CHoRUS Equitable AI**
