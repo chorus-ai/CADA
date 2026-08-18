@@ -1,3 +1,15 @@
 # Table of contents
 
-* [Developer Platform](README.md)
+* [Overview](README.md)
+* [Roles & Permissions](roles-and-permissions.md)
+* [Workflow](workflow.md)
+* [Dashboard](dashboard.md)
+* [Annotation Modules](annotation-modules.md)
+  * [AFib Annotation](afib-annotation.md)
+  * [Signal Quality (SQi)](signal-quality.md)
+  * [Clinical Notes](clinical-notes.md)
+  * [Entity Annotation (NER)](entity-annotation.md)
+  * [LLM Output Evaluation](llm-evaluation.md)
+  * [Other Modules](other-modules.md)
+* [Adjudication](adjudication.md)
+* [Admin Tools](admin-tools.md)
