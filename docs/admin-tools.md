@@ -6,7 +6,7 @@ These are where projects get set up and staffed before any annotation work begin
 
 ## Project
 
-![Project overview](screens/01-projects.png)
+![Project overview](../screens/01-projects.png)
 
 A searchable board of every annotation project — Notes, AFib, SQi, Entity, LLM Eval,
 and so on — each shown as a card with its dataset, description, and a live count of

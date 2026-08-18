@@ -4,7 +4,7 @@ A verification workspace for entities that were automatically extracted from cli
 text by an NLP pipeline (for example MetaMap) — drugs, persons, conditions, and similar
 tagged spans.
 
-![Entity annotation](screens/05-entity.png)
+![Entity annotation](../screens/05-entity.png)
 
 ## How it works
 

@@ -3,7 +3,7 @@
 Once an event has been labeled by its annotators, adjudication is where those labels
 get reconciled into a single, gold-standard value.
 
-![Adjudication](screens/07-adjudication.png)
+![Adjudication](../screens/07-adjudication.png)
 
 ## How it works
 

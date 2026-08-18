@@ -2,7 +2,7 @@
 
 A full-screen ECG waveform labeling workspace for identifying atrial fibrillation.
 
-![AFib annotation](screens/02-afib.png)
+![AFib annotation](../screens/02-afib.png)
 
 ## Layout
 

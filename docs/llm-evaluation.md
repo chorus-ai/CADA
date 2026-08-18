@@ -3,7 +3,7 @@
 A rating workspace for scoring model-generated answers, used to build evaluation
 datasets for clinical LLMs.
 
-![LLM output evaluation](screens/06-llm-eval.png)
+![LLM output evaluation](../screens/06-llm-eval.png)
 
 ## How it works
 

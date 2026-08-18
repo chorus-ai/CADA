@@ -3,7 +3,7 @@
 A workspace for grading the quality of physiological signal recordings (PPG/ECG)
 region by region, rather than labeling the whole recording at once.
 
-![Signal quality annotation](screens/03-sqi.png)
+![Signal quality annotation](../screens/03-sqi.png)
 
 ## How it works
 

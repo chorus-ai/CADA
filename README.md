@@ -24,7 +24,7 @@ Cohort  →  Assign  →  Annotate  →  Adjudicate
 4. **Adjudicate** — adjudicators compare every annotator's answers for an event and
    pick the final, gold-standard value.
 
-See [Workflow](workflow.md) for more detail.
+See [Workflow](docs/workflow.md) for more detail.
 
 ## Roles, in short
 
@@ -37,18 +37,18 @@ independent:
 | **Annotator** | Labels their assigned events. Can't see other annotators' answers. |
 | **Adjudicator** | Reviews all annotators' answers for an event and sets the final value. Never adjudicates their own annotations. |
 
-See [Roles & Permissions](roles-and-permissions.md) for the full picture, including
+See [Roles & Permissions](docs/roles-and-permissions.md) for the full picture, including
 which role combinations are and aren't allowed.
 
 ## Finding your way around
 
-- [Dashboard](dashboard.md) — your landing page: assignment cards grouped by role.
-- [Annotation Modules](annotation-modules.md) — one page per data type you might be
+- [Dashboard](docs/dashboard.md) — your landing page: assignment cards grouped by role.
+- [Annotation Modules](docs/annotation-modules.md) — one page per data type you might be
   asked to annotate (AFib, Signal Quality, Clinical Notes, Entity/NER, LLM Output
   Evaluation, and others).
-- [Adjudication](adjudication.md) — how adjudicators resolve annotator disagreement
+- [Adjudication](docs/adjudication.md) — how adjudicators resolve annotator disagreement
   into a final value.
-- [Admin Tools](admin-tools.md) — project, user, bucket, model, and report screens
+- [Admin Tools](docs/admin-tools.md) — project, user, bucket, model, and report screens
   (admin role only).
 
 ## Access CADA

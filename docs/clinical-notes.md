@@ -2,7 +2,7 @@
 
 A concept-level review workspace for real clinical notes.
 
-![Clinical notes annotation](screens/04-notes.png)
+![Clinical notes annotation](../screens/04-notes.png)
 
 ## How it works
 
