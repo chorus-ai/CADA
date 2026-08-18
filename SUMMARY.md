@@ -1,3 +1,15 @@
 # Table of contents
 
-* [CADA](README.md)
+* [Overview](README.md)
+* [Roles & Permissions](docs/roles-and-permissions.md)
+* [Workflow](docs/workflow.md)
+* [Dashboard](docs/dashboard.md)
+* [Annotation Modules](docs/annotation-modules.md)
+  * [AFib Annotation](docs/afib-annotation.md)
+  * [Signal Quality (SQi)](docs/signal-quality.md)
+  * [Clinical Notes](docs/clinical-notes.md)
+  * [Entity Annotation (NER)](docs/entity-annotation.md)
+  * [LLM Output Evaluation](docs/llm-evaluation.md)
+  * [Other Modules](docs/other-modules.md)
+* [Adjudication](docs/adjudication.md)
+* [Admin Tools](docs/admin-tools.md)
